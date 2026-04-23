@@ -1,135 +1,104 @@
 # nayoi
 
-nayoi is a small tool I made to build Minecraft plugins without using Gradle or Maven.
+nayoi is a small tool I made to build Minecraft plugins without using
+Gradle or Maven.
 
-Sometimes those tools feel too heavy just to build a simple plugin, so this tool keeps things simple.  
-It's just one Java file that handles building your plugin.
+Sometimes those tools feel too heavy just to build a simple plugin, so
+this tool keeps things simple. It's just one Java file that handles
+building your plugin.
 
----
+------------------------------------------------------------------------
 
 ## What it can do
 
-- create new plugin projects
-- download Paper / Spigot / Folia API automatically
-- download Maven dependencies
-- compile Java or Kotlin
-- generate `plugin.yml`
-- build the final `.jar`
-- watch files and rebuild automatically
-- run a server in dev mode
+-   create new plugin projects
+-   download Paper / Spigot / Folia API automatically
+-   download Maven dependencies
+-   compile Java or Kotlin
+-   generate `plugin.yml`
+-   build the final `.jar`
+-   watch files and rebuild automatically
+-   run a server in dev mode
 
----
+------------------------------------------------------------------------
 
 ## Requirements
 
-You only need:
+-   Java 17 or newer
+-   `javac` available in your terminal
+-   internet connection
 
-- Java 17 or newer
-- `javac` available in your terminal
-- internet connection (for downloading APIs)
-
----
+------------------------------------------------------------------------
 
 ## Download
 
-Clone the repository:
-
-
+``` bash
 git clone https://github.com/Bluezly/nayoi.git
-
 cd nayoi
+```
 
-
-Or just download the `nayoi.java` file.
-
----
+------------------------------------------------------------------------
 
 ## Compile
 
-Compile the tool:
-
-
+``` bash
 javac nayoi.java
-
-
-Then run it with:
-
-
 java nayoi
+```
 
-
----
+------------------------------------------------------------------------
 
 ## Create a plugin
 
-To create a new plugin project:
-
-
+``` bash
 java nayoi --init
+```
 
+or
 
-Or quick project creation:
-
-
+``` bash
 java nayoi new MyPlugin
+```
 
+------------------------------------------------------------------------
 
----
+## Build
 
-## Build your plugin
-
-Inside the project folder run:
-
-
+``` bash
 java ../nayoi
+```
 
+Output:
 
-The plugin jar will be created inside:
+    build/
 
+------------------------------------------------------------------------
 
-build/
+## Watch
 
-
----
-
-## Watch mode
-
-Automatically rebuild when files change:
-
-
+``` bash
 java nayoi --watch
+```
 
+------------------------------------------------------------------------
 
----
+## Dev
 
-## Dev mode
-
-Build, run the server, and auto reload the plugin:
-
-
+``` bash
 java nayoi --dev
+```
 
+------------------------------------------------------------------------
 
----
+## Dependencies
 
-## Add dependencies
-
-Example:
-
-
+``` bash
 java nayoi add gson
-
-
-or full Maven format:
-
-
 java nayoi add com.google.code.gson:gson:2.10.1
+```
 
-
----
+------------------------------------------------------------------------
 
 ## Idea
-
-The idea behind nayoi is simple:
 
 build Minecraft plugins without heavy build tools.
